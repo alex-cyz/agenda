@@ -11,6 +11,22 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'cuenta',
+    loadChildren: () => import('./cuenta/cuenta.module').then( m => m.CuentaPageModule)
+  },
+  {
+    path: 'econtacto',
+    loadChildren: () => import('./econtacto/econtacto.module').then( m => m.EcontactoPageModule)
+  },
+  {
+    path: 'menu',
+    loadChildren: () => import('./menu/menu.module').then( m => m.MenuPageModule)
+  },
+  {
+    path: 'rclave',
+    loadChildren: () => import('./rclave/rclave.module').then( m => m.RclavePageModule)
+  },
 ];
 
 @NgModule({

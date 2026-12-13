@@ -1,0 +1,37 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Crear Cuenta</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-input label="Cédula" label-placement="floating"
+    [(ngModel)]="txtcedula">
+  </ion-input>
+
+  <ion-input label="Nombre" label-placement="floating"
+    [(ngModel)]="txtnombre">
+  </ion-input>
+
+  <ion-input label="Apellido" label-placement="floating"
+    [(ngModel)]="txtapellido">
+  </ion-input>
+
+  <ion-input label="Correo" label-placement="floating"
+    [(ngModel)]="txtcorreo" type="email">
+  </ion-input>
+
+  <ion-input label="Clave" label-placement="floating"
+    [(ngModel)]="txtclave" type="password">
+  </ion-input>
+
+  <ion-button expand="block" color="success">
+    Crear Cuenta
+  </ion-button>
+
+  <ion-button expand="block" fill="clear" (click)="cancelar()">
+  Cancelar
+  </ion-button>
+
+</ion-content>
